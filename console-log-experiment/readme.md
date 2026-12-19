@@ -139,21 +139,19 @@ The selected experiment will execute and print its execution flow to the console
 
 ### Execution Screenshots
 #### Experiment Selection Menu
-<img src="https://github.com/DeveloperAcademy-POSTECH/2026-concurrency-lab/blob/swift-concurrency/cue/console-log-experiment/console-log-experiment/images/experiment-selection-menu.png" width="350">
+<img src="https://github.com/yuseongchae/2026-concurrency-lab/blob/main/console-log-experiment/images/experiment-selection-menu.png" width="350">
 
 #### Experiment 1: Synchronous Path
-<img src="https://github.com/DeveloperAcademy-POSTECH/2026-concurrency-lab/blob/swift-concurrency/cue/console-log-experiment/console-log-experiment/images/experiment-1.png" width="350">
+<img src="https://github.com/yuseongchae/2026-concurrency-lab/blob/main/console-log-experiment/images/experiment-1.png" width="350">
 
 #### Experiment 2: Async No Await
-<img src="https://github.com/DeveloperAcademy-POSTECH/2026-concurrency-lab/blob/swift-concurrency/cue/console-log-experiment/console-log-experiment/images/experiment-2.png" width="350">
+<img src="https://github.com/yuseongchae/2026-concurrency-lab/blob/main/console-log-experiment/images/experiment-2.png" width="350">
 
 #### Experiment 3: Single Suspension
-<img src="https://github.com/DeveloperAcademy-POSTECH/2026-concurrency-lab/blob/swift-concurrency/cue/console-log-experiment/console-log-experiment/images/experiment-3.png" width="350">
+<img src="https://github.com/yuseongchae/2026-concurrency-lab/blob/main/console-log-experiment/images/experiment-3.png" width="350">
 
 #### Experiment 4: Multiple Suspension
-<img src="https://github.com/DeveloperAcademy-POSTECH/2026-concurrency-lab/blob/swift-concurrency/cue/console-log-experiment/console-log-experiment/images/experiment-4.png" width="350">
-
-
+<img src="https://github.com/yuseongchae/2026-concurrency-lab/blob/main/console-log-experiment/images/experiment-4.png" width="350">
 
 ### Prerequisites
 This project requires:
