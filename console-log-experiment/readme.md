@@ -187,7 +187,7 @@ All experiments in this repository follow a standardized tag system to make code
 |------|-------------|---------|
 | EXP (Experiment) | Add new experiment code | `[EXP] add async function for suspension test` |
 | OBS (Observe) | Add observations about execution flow behavior | `[OBS] check thread hopping after resumption` |
-| LOG (Console Log) | Add or modify console logging output정 | `[LOG] print thread id before and after await` |
+| LOG (Console Log) | Add or modify console logging output | `[LOG] print thread id before and after await` |
 | DOC (Docs) | Update documentation, README, or learning notes | `[DOC] document state machine analysis in readme` |
 | RFT (Refactor) | Improve or reorganize experiment structure | `[RFT] simplify task execution code blocks` |
 | CMP (Compare) | Compare different concurrency behaviors or execution models | `[CMP] test execution order of sync vs async` |
